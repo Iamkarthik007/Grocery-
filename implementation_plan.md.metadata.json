@@ -1,0 +1,5 @@
+{
+  "artifactType": "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
+  "summary": "Implementation plan for the Indian Grocery App.\nProposed stack: Next.js, Vanilla CSS.\nKey features: Product listing, Cart, Checkout.",
+  "updatedAt": "2025-11-23T16:27:15.126274Z"
+}

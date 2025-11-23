@@ -1,0 +1,28 @@
+# Task List: Indian Grocery App
+
+- [x] Project Setup <!-- id: 0 -->
+    - [x] Initialize Next.js project <!-- id: 1 -->
+    - [x] Configure basic metadata and title <!-- id: 2 -->
+- [x] Design System & Layout <!-- id: 3 -->
+    - [x] Create global styles (CSS variables for colors, typography) <!-- id: 4 -->
+    - [x] Build Layout component (Header, Footer) <!-- id: 5 -->
+- [x] Product Catalog <!-- id: 6 -->
+    - [x] Create mock data for Indian groceries <!-- id: 7 -->
+    - [x] Build ProductCard component <!-- id: 8 -->
+    - [x] Build ProductGrid component <!-- id: 9 -->
+    - [x] Implement Home page with product listing <!-- id: 10 -->
+- [x] Cart Functionality <!-- id: 11 -->
+    - [x] Create CartContext for state management <!-- id: 12 -->
+    - [x] Build CartSidebar or CartPage <!-- id: 13 -->
+    - [x] Implement Add/Remove/Update quantity logic <!-- id: 14 -->
+- [x] Checkout Flow <!-- id: 15 -->
+    - [x] Build Checkout page (form) <!-- id: 16 -->
+    - [x] Implement mock order submission <!-- id: 17 -->
+- [x] Verification & Polish <!-- id: 18 -->
+    - [x] Verify user flows (Browse -> Add to Cart -> Checkout) <!-- id: 19 -->
+    - [x] Polish UI/UX (animations, responsive design) <!-- id: 20 -->
+- [/] Admin Features <!-- id: 21 -->
+    - [x] Implement Order Persistence (localStorage) <!-- id: 22 -->
+    - [x] Build Admin Login page <!-- id: 23 -->
+    - [x] Build Admin Dashboard (Sales Data) <!-- id: 24 -->
+    - [/] Verify Admin flow <!-- id: 25 -->
